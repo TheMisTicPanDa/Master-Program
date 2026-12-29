@@ -1,0 +1,63 @@
+{
+  "model": "augmented",
+  "seed": 42,
+  "labels": [
+    "cardboard",
+    "glass",
+    "metal",
+    "paper",
+    "plastic",
+    "trash",
+    "clothes",
+    "others"
+  ],
+  "split_sha256": "03b535739d56590432a03b342b5aab9e790c5d1784d3b4a6e5b3de3da1280135",
+  "parameters": {
+    "kernel": "rbf",
+    "C": 5.0,
+    "gamma": 2.0,
+    "class_weight": "balanced",
+    "input_width_height": [
+      128,
+      96
+    ],
+    "feature_count": 1500,
+    "hog_cell": 16,
+    "hog_bins": 9,
+    "hsv_bins": 16,
+    "pretrained_weights": null
+  },
+  "validation": {
+    "accuracy": 0.8847845206684257,
+    "macro_f1": 0.8413928847131252
+  },
+  "split_counts": {
+    "train": 5301,
+    "val": 1137,
+    "test": 1134
+  },
+  "python": "3.12.7",
+  "packages": {
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.8.0",
+    "joblib": "1.4.2"
+  },
+  "training_augmentation": {
+    "rotation_degrees": [
+      -10,
+      10
+    ],
+    "brightness_range": [
+      0.85,
+      1.15
+    ],
+    "contrast_range": [
+      0.85,
+      1.15
+    ],
+    "views_per_image": 2,
+    "weight_per_view": 0.5
+  }
+}

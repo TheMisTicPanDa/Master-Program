@@ -1,0 +1,4 @@
+model,accuracy,macro_f1
+baseline,0.897977,0.858373
+augmented,0.884785,0.841393
+mobilenetv2,0.942832,0.895799

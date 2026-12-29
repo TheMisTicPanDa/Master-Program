@@ -1,0 +1,5 @@
+metric,baseline,augmented,mobilenetv2,highest
+accuracy,0.880952,0.877425,0.913580,mobilenetv2
+macro_precision,0.856146,0.851673,0.848147,baseline
+macro_recall,0.820745,0.823882,0.847085,mobilenetv2
+macro_f1,0.836880,0.836937,0.846599,mobilenetv2

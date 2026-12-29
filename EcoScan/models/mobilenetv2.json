@@ -1,0 +1,73 @@
+{
+  "model": "mobilenetv2",
+  "seed": 42,
+  "labels": [
+    "cardboard",
+    "glass",
+    "metal",
+    "paper",
+    "plastic",
+    "trash",
+    "clothes",
+    "others"
+  ],
+  "split_sha256": "03b535739d56590432a03b342b5aab9e790c5d1784d3b4a6e5b3de3da1280135",
+  "parameters": {
+    "backbone": "MobileNetV2",
+    "pretrained_weights": "ImageNet",
+    "backbone_trainable": "top_30_layers",
+    "input_width_height": [
+      224,
+      168
+    ],
+    "padding_top_bottom": [
+      28,
+      28
+    ],
+    "classifier": "Dense(8, softmax)",
+    "optimizer": "Adam",
+    "loss": "categorical_crossentropy",
+    "learning_rate": 0.001,
+    "fine_tune_lr": 1e-05,
+    "batch_size": 64,
+    "class_weight": "balanced",
+    "max_epochs": 30,
+    "patience": 5,
+    "epochs_run": 16,
+    "best_epoch": 13,
+    "tensorflow": "2.22.0"
+  },
+  "validation": {
+    "accuracy": 0.9428320140721196,
+    "macro_f1": 0.8957986635135775
+  },
+  "split_counts": {
+    "train": 5301,
+    "val": 1137,
+    "test": 1134
+  },
+  "python": "3.14.7",
+  "packages": {
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.8.0",
+    "joblib": "1.6.0"
+  },
+  "training_augmentation": {
+    "rotation_degrees": [
+      -10,
+      10
+    ],
+    "brightness_range": [
+      0.85,
+      1.15
+    ],
+    "contrast_range": [
+      0.85,
+      1.15
+    ],
+    "views_per_image": 2,
+    "weight_per_view": 0.5
+  }
+}
